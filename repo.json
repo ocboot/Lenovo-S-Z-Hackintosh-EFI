@@ -1,0 +1,42 @@
+{
+  "repo": "Lenovo-S-Z-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo S Z",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo S Z (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/S Z/S410",
+      "slug": "lenovo-ideapad-s410-efi",
+      "title_en": "Lenovo IdeaPad S410",
+      "folder": "Lenovo-IdeaPad-S410",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/S Z/S41-70",
+      "slug": "lenovo-s41-70-efi",
+      "title_en": "Lenovo S41-70",
+      "folder": "Lenovo-S41-70",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/S Z/Z50-70",
+      "slug": "lenovo-z50-70-efi",
+      "title_en": "Lenovo Z50-70",
+      "folder": "Lenovo-Z50-70",
+      "version": "1.0.8"
+    }
+  ]
+}
