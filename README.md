@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Lenovo IdeaPad S410** — [EFI Download](https://github.com/ocboot/Lenovo-S-Z-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-S410-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-s410-efi/)
-- **Lenovo S41-70** — [EFI Download](https://github.com/ocboot/Lenovo-S-Z-Hackintosh-EFI/releases/download/latest/Lenovo-S41-70-EFI.7z) · [Details](https://ocboot.com/lenovo-s41-70-efi/)
-- **Lenovo Z50-70** — [EFI Download](https://github.com/ocboot/Lenovo-S-Z-Hackintosh-EFI/releases/download/latest/Lenovo-Z50-70-EFI.7z) · [Details](https://ocboot.com/lenovo-z50-70-efi/)
+- **Lenovo IdeaPad S410** — [EFI Download](https://github.com/ocboot/Lenovo-S-Z-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-S410-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-s410-hackintosh-efi/)
+- **Lenovo S41-70** — [EFI Download](https://github.com/ocboot/Lenovo-S-Z-Hackintosh-EFI/releases/download/latest/Lenovo-S41-70-EFI.7z) · [Details](https://ocboot.com/lenovo-s41-70-hackintosh-efi/)
+- **Lenovo Z50-70** — [EFI Download](https://github.com/ocboot/Lenovo-S-Z-Hackintosh-EFI/releases/download/latest/Lenovo-Z50-70-EFI.7z) · [Details](https://ocboot.com/lenovo-z50-70-hackintosh-efi/)
 
 ## Installation Guide
 
